@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 9e39742c99c15df4784d3261857063a2
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 296347
+  packageName: Military Weapons (Collection)
+  packageVersion: 1.0
+  assetPath: Assets/MillitaryWeapons/Source/Materials/MI_TankProps.mat
+  uploadId: 692621
